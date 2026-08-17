@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | LumaCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="site-header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Luma<span>Cart</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">
+                Cart <span id="cart-count">0</span>
+            </a>
+        </div>
+
+        <button id="theme-toggle"
+                class="theme-btn"
+                aria-label="Toggle dark mode">
+            ◐
+        </button>
+
+    </nav>
+
+</header>
+
+<main class="cart-page">
+    <section class="cart-heading">
+        <p class="eyebrow">YOUR BAG</p>
+
+        <h1> Shopping Cart</h1>
+
+        <p> Review your selected products before checkout.</p>
+    </section>
+
+    <section class="cart-layout">
+         <!--cart item-->
+         <div id="cart-items" class="cart-items" aria-live="polite"></div>
+
+         <!--cart summary-->
+         <aside class="cart-summary">
+            <h2> Order Summary</h2>
+            <div class="summary-row">
+                <span>Items</span>
+                <strong id="summary--items">0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">₹0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <strong>Free</strong>
+            </div>
+            
+            <hr>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <strong id="cart-total"> ₹0</strong>
+            </div>
+
+            <button id="checkout-btn" class="checkout-btn"> Proceed to Checkout</button>
+
+            <button id="clear-cart" class="clear-btn"> 
+                clear Cart
+            </button>
+            <a href="products.html" class="clear-btn"></a>
+         </aside>
+    </section>
+</main>
+
+<footer class="footer">
+
+    <p>
+        © 2026 LumaCart. Built as a web development project.
+    </p>
+
+</footer>
+<script src="app.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

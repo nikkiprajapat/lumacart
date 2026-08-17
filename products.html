@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Browse products at LumaCart">
+
+    <title>Products | LumaCart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Luma<span>Cart</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">
+                Cart <span id="cart-count">0</span>
+            </a>
+        </div>
+
+        <button id="theme-toggle"
+                class="theme-btn"
+                aria-label="Toggle dark mode">
+            ◐
+        </button>
+
+    </nav>
+
+</header>
+
+
+<main class="products-page">
+
+    <section class="products-header">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h1>Find your next favourite.</h1>
+        <p>Explore our hand-picked collection of useful products for everyday life.</p>
+    </section>
+
+    <section class="product-controls">
+
+        <div class="search-box">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search products..."
+                aria-label="Search products"
+            >
+            <button id="clearSearch" type="button">×</button>
+        </div>
+
+        <div class="category-buttons">
+            <button class="category  filter-btn active" data-category="all">All</button>
+            <button class="category filter-btn" data-category="tech">Tech</button>
+            <button class="category filter-btn" data-category="home">Home</button>
+            <button class="category filter-btn" data-category="lifestyle">Lifestyle</button>
+        </div>
+
+    </section>
+
+    <section id="productGrid" class="product-grid"></section>
+
+    <p id="noResults" class="no-results">
+        No products found. Try another search.
+    </p>
+
+</main>
+
+
+
+<footer class="footer">
+
+    <p>© 2026 LumaCart. Built as a web development project.</p>
+
+</footer>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+
+
+</body>
+</html>
